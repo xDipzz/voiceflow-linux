@@ -7,7 +7,7 @@ Offline voice typing for Linux using `faster-whisper`.
 ```bash
 sudo apt update
 sudo apt install python3 python3-pip python3-venv python3-tk portaudio19-dev ffmpeg
-git clone https://github.com/your-name/voiceflow-linux.git
+git clone https://github.com/xDipzz/voiceflow-linux.git
 cd voiceflow-linux
 python3 -m venv .venv
 . .venv/bin/activate
