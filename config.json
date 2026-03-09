@@ -1,0 +1,16 @@
+{
+  "model": "base",
+  "microphone_device": null,
+  "hotkey": [
+    "space",
+    "v"
+  ],
+  "enable_gpu": true,
+  "language": null,
+  "sample_rate": 16000,
+  "typing_interval": 0.0,
+  "vad_filter": true,
+  "min_record_seconds": 0.15,
+  "download_root": "~/.cache/voiceflow-linux/models",
+  "log_level": "INFO"
+}
